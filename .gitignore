@@ -1,0 +1,9 @@
+.env
+books/
+faiss_index/
+results.csv
+__pycache__/
+*.pyc
+venv/
+langgraph_proj_env3/
+.vscode/

@@ -1,0 +1,15 @@
+question,expected_answer,expected_source
+What is pruning in a decision tree?,Removing branches that add little predictive value to reduce overfitting,book
+What is overfitting?,"A model fits the training data too closely, including noise, and performs poorly on new data",book
+What is the capital of Australia?,Canberra,web
+Who wrote Romeo and Juliet?,William Shakespeare,web
+What is underfitting?,"A model is too simple to capture the pattern, so it performs poorly on both training and new data",book
+Who received the 2024 Nobel Prize in Chemistry?,"David Baker, Demis Hassabis and John Jumper",web
+Who won the 2024 ACM Turing Award?,Andrew Barto and Richard Sutton,web
+Who won the 2018 ACM Turing Award?,"Yoshua Bengio, Geoffrey Hinton and Yann LeCun",web
+Which company developed the FAISS library?,"Meta, formerly Facebook",web
+Which company develops LangGraph?,LangChain,web
+How does the k-nearest neighbours algorithm work?,It predicts from the majority class or average value of the k closest training points,book
+What is a random forest?,An ensemble of decision trees trained on random samples and features whose predictions are combined,book
+What is the difference between bagging and boosting,"Bagging trains models independently on resampled data, while boosting trains them in sequence to correct earlier errors",book
+What is a support vector machine?,A model that finds the decision boundary with the largest margin between classes,book

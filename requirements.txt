@@ -1,0 +1,10 @@
+langgraph
+langchain-core
+langchain-community
+langchain-openai
+langchain-tavily
+langchain-text-splitters
+faiss-cpu
+pymupdf
+python-dotenv
+pydantic
